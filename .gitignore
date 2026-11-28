@@ -1,0 +1,4 @@
+.env
+backend/build/
+build/
+dist/

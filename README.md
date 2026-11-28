@@ -27,6 +27,8 @@ The health endpoint is `http://localhost:8080/health`. API requests require a Su
 
 Deploy this repository's static screens to Vercel. Deploy `backend/Dockerfile` as a container service (for example, Render, Fly.io, or Cloud Run), then set `SUPABASE_URL`, `SUPABASE_ANON_KEY`, and `ALLOWED_ORIGINS` on that service. Add the deployed API origin to the frontend's API configuration when wiring the screens. Vercel serves the UI but does not host this C++ HTTP server as a standard Vercel Function.
 
+For the Vercel project, set `SUPABASE_URL`, `SUPABASE_ANON_KEY`, and `EXAMOS_API_URL` as build environment variables. The build script copies the screens to `dist/` and generates the browser runtime config. The anon key is public by design; RLS is mandatory. The student login, exam launch, question load, answer autosave, submission, and receipt screens use the shared browser client.
+
 Before production, wire the static prototype controls to Supabase Auth and these endpoints, replace sample identities and telemetry, configure institutional identity verification, and test the policies with student/proctor accounts. Browser-side lockdown and biometric claims in the mockups are not security controls.
 
 ## API routes

@@ -1,0 +1,328 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_stack" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { 'colors': { 'surface-bright': '#31394d', 'on-background': '#dae2fd', 'surface-dim': '#0b1326', 'tertiary': '#ffb95f', 'on-primary-fixed': '#0f0069', 'on-secondary': '#003824', 'on-primary-fixed-variant': '#3323cc', 'secondary-fixed': '#6ffbbe', 'surface': '#0b1326', 'tertiary-fixed': '#ffddb8', 'secondary-container': '#00a572', 'on-primary-container': '#dad7ff', 'on-tertiary': '#472a00', 'tertiary-container': '#885500', 'on-surface': '#dae2fd', 'surface-container-high': '#222a3d', 'on-secondary-container': '#00311f', 'on-error': '#690005', 'primary-fixed': '#e2dfff', 'on-secondary-fixed': '#002113', 'secondary': '#4edea3', 'primary-container': '#4f46e5', 'on-surface-variant': '#c7c4d8', 'surface-tint': '#c3c0ff', 'outline-variant': '#464555', 'inverse-primary': '#4d44e3', 'on-error-container': '#ffdad6', 'tertiary-fixed-dim': '#ffb95f', 'secondary-fixed-dim': '#4edea3', 'primary-fixed-dim': '#c3c0ff', 'inverse-surface': '#dae2fd', 'inverse-on-surface': '#283044', 'on-tertiary-container': '#ffd4a4', 'on-secondary-fixed-variant': '#005236', 'on-primary': '#1d00a5', 'surface-container': '#171f33', 'surface-container-low': '#131b2e', 'outline': '#918fa1', 'surface-container-highest': '#2d3449', 'surface-variant': '#2d3449', 'error': '#ffb4ab', 'on-tertiary-fixed-variant': '#653e00', 'background': '#0b1326', 'on-tertiary-fixed': '#2a1700', 'error-container': '#93000a', 'primary': '#c3c0ff', 'surface-container-lowest': '#060e20' }, 'borderRadius': { 'DEFAULT': '0.125rem', 'lg': '0.25rem', 'xl': '0.5rem', 'full': '0.75rem' }, 'spacing': { 'margin': '1.5rem', 'space-lg': '1.5rem', 'gutter': '1.25rem', 'space-xl': '2.5rem', 'space-md': '1rem', 'space-sm': '0.5rem', 'space-xs': '0.25rem' }, 'fontFamily': { 'label-lg': ['JetBrains Mono'], 'headline-lg': ['Space Grotesk'], 'display-lg': ['Space Grotesk'], 'headline-lg-mobile': ['Space Grotesk'], 'headline-md': ['Space Grotesk'], 'body-md': ['Inter'], 'display-lg-mobile': ['Space Grotesk'], 'body-sm': ['Inter'], 'body-lg': ['Inter'], 'label-md': ['JetBrains Mono'], 'label-sm': ['JetBrains Mono'], 'timer-display': ['JetBrains Mono'], 'headline-sm': ['Space Grotesk'] }, 'fontSize': { 'label-lg': ['14px', {'lineHeight': '20px', 'letterSpacing': '0.02em', 'fontWeight': '500'}], 'headline-lg': ['30px', {'lineHeight': '38px', 'letterSpacing': '-0.015em', 'fontWeight': '600'}], 'display-lg': ['40px', {'lineHeight': '48px', 'letterSpacing': '-0.02em', 'fontWeight': '700'}], 'headline-lg-mobile': ['24px', {'lineHeight': '32px', 'fontWeight': '600'}], 'headline-md': ['22px', {'lineHeight': '30px', 'fontWeight': '600'}], 'body-md': ['14px', {'lineHeight': '22px', 'fontWeight': '400'}], 'display-lg-mobile': ['28px', {'lineHeight': '36px', 'letterSpacing': '-0.01em', 'fontWeight': '700'}], 'body-sm': ['12px', {'lineHeight': '18px', 'fontWeight': '400'}], 'body-lg': ['16px', {'lineHeight': '26px', 'fontWeight': '400'}], 'label-md': ['12px', {'lineHeight': '16px', 'letterSpacing': '0.04em', 'fontWeight': '500'}], 'label-sm': ['10px', {'lineHeight': '14px', 'letterSpacing': '0.06em', 'fontWeight': '600'}], 'timer-display': ['32px', {'lineHeight': '36px', 'letterSpacing': '-0.03em', 'fontWeight': '700'}], 'headline-sm': ['18px', {'lineHeight': '26px', 'fontWeight': '600'}] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)] pt-safe"><div class="h-20 px-gutter flex flex-col justify-center gap-space-xs"><div class="flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go Back" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">arrow_back</span></button><img alt="ExamOS Security Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3AqdzutB1aH-qPTY6fhRbxu2lj_1xLVYOnoNrtv6Xt3sZh9j766bt09Ss2PXN0TZ7nQj1XtSK8K52zGgul4UqoyeaSIGJoXOGn8rtK2ST38NvrEqlLIFVLLluswlLpEnnRB-dRH5fpfjiCWMSKvP2tG9W8ww6ey4DwWUAmSWvxOrvUXyKXqV0w1hCIBkNlhCp7AK4jXSlIU4jL1ztCr3KBL-h7-P-w1cDygC7jG0"><h1 class="font-headline-sm text-headline-sm tracking-tight text-on-surface truncate">Active Exam Session</h1></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-secondary-container/20 text-secondary font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span><span>ENC-LIVE</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5u2byqRcDt4pTMwbrJeqwYu2h1hho1et_IRs_-xtjXiLCkvr4CSQ1bf39hX_Z6IScDe9LSbyFArRUbgs94vPHbBVsBY9EsnaLUzaxWcjTXOwIr8KxwncQ8e_6ZLK4JCvKW9eSdmoV4_s8CHFtxCuKcBYd41k6fK1DK8AYRHGuoAD1kkgGtJzXbBxh9soi0hIl1X8BxhbCwYu7q3_9uyYBsKMKprfDRnHnXksmc40"></div></div><div class="flex items-center justify-between px-1 py-0.5 rounded bg-surface-container-lowest/80"><div class="flex items-center gap-1.5 text-secondary"><span class="material-symbols-outlined text-[14px]">shield_locked</span><span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">SECURE ENCLAVE ACTIVE</span></div><span class="font-label-sm text-label-sm text-tertiary font-mono">STRICT COMPLIANCE</span></div></div></header><main class="flex flex-col relative w-full px-gutter pt-20 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-10 space-y-4">
+<!-- Floating Lockdown Status Bar -->
+<div class="sticky top-20 z-40 bg-surface-container-high/95 backdrop-blur-md rounded-xl p-3 shadow-md flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<!-- High-visibility countdown timer -->
+<div class="flex items-center gap-2 bg-surface-container-lowest px-3 py-1.5 rounded-lg">
+<span class="material-symbols-outlined text-tertiary text-[18px] animate-pulse">timer</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Remaining</span>
+<span class="font-timer-display text-[20px] leading-none font-bold text-tertiary" id="countdown">01:22:56</span>
+</div>
+</div>
+<!-- Sync Status & Proctor Live Mini View -->
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container/20 text-secondary">
+<span class="material-symbols-outlined text-[14px]">cloud_done</span>
+<span class="font-label-sm text-label-sm font-medium" id="autosave-tag">Auto-saved 2s ago</span>
+</div>
+<!-- Compact AI Mini PiP -->
+<button class="relative group flex items-center justify-center p-1 rounded-lg bg-surface-container-lowest hover:bg-surface-bright transition-all" id="pip-toggle" title="AI Verification Active">
+<div class="relative w-9 h-9 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up video feed thumbnail of female student candidate focused on exam screen, with cyan digital facial landmark tracking mesh points overlaid across facial features, biometric telemetry UI elements in a dark room environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhA533t-3rNTwbACkR-CbsrMBsOvR6a0vB7TtXfaCVLe1GVl_qFAHFgbgg-Fp4b8IJYKMlePIq0BQzMzjsLAEVAjYoMSR83Dzi2kA5jhxqVRd5E3UBUilkZLNyJdggOL4l12dG0fXRDffUMR_0a4On5KtUCAkQHvADmSQJ7YwLjem2Ec3iUFgLexSmaf34ZWj2INdtq0AE2XiONj6iNTYUYtsM4g48QkcMLoSUpgo">
+<div class="absolute inset-0 bg-primary/10"></div>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-secondary rounded-full border border-surface-container-lowest animate-ping"></div>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-secondary rounded-full"></div>
+</div>
+</button>
+</div>
+</div>
+<!-- Progress Indicator Bar -->
+<div class="flex flex-col gap-1 pt-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Question 14 of 40</span>
+<span class="font-semibold text-primary">35% Completed</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full transition-all duration-300" style="width: 35%"></div>
+</div>
+</div>
+</div>
+<!-- Proctor Telemetry Sub-Banner -->
+<div class="flex items-center justify-between px-3 py-2 rounded-xl bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">face</span>
+<span class="text-on-surface">AI Proctor: <span class="text-secondary font-semibold">Normal</span> · Face Centered</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[14px]">graphic_eq</span>
+<span>0 Audio Spikes</span>
+<span class="text-surface-bright">•</span>
+<span class="font-mono text-secondary">38ms</span>
+</div>
+</div>
+<!-- Main Question Card Container -->
+<div class="bg-surface-container rounded-xl p-4 flex flex-col gap-4 shadow-sm">
+<!-- Header of Question -->
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary-container text-on-primary-container font-semibold">SECTION B</span>
+<span class="font-label-sm text-label-sm text-tertiary font-mono">4.0 MARKS</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-1">Dynamic Programming &amp; Concurrency</h2>
+</div>
+<button aria-label="Flag Question for Review" class="min-h-[36px] px-2.5 py-1 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface-variant hover:text-tertiary transition-colors flex items-center gap-1.5" id="flag-btn" onclick="toggleFlag()">
+<span class="material-symbols-outlined text-[18px]" id="flag-icon">bookmark_border</span>
+<span class="font-label-sm text-label-sm" id="flag-text">Flag</span>
+</button>
+</div>
+<!-- Question Scenario & Problem Definition -->
+<div class="text-body-md text-on-surface space-y-2 leading-relaxed">
+<p>Consider the multi-threaded state memoization routine shown below. Threads concurrently access the shared state cache using a double-checked locking mechanism.</p>
+</div>
+<!-- Code Block with Syntax Accent -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 font-label-md text-label-md overflow-x-auto relative">
+<div class="flex items-center justify-between pb-2 mb-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-mono flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+          StateSyncCache.java
+        </span>
+<span class="text-on-surface-variant uppercase tracking-wider">Lines 18-28</span>
+</div>
+<pre class="text-on-surface font-mono leading-5"><code><span class="text-tertiary">public</span> <span class="text-secondary">V</span> <span class="text-primary">computeIfAbsent</span>(<span class="text-secondary">K</span> key) {
+  <span class="text-secondary">V</span> result = memo.get(key);
+  <span class="text-tertiary">if</span> (result == <span class="text-primary-fixed">null</span>) {
+    <span class="text-tertiary">synchronized</span> (lock) {
+      result = memo.get(key);
+      <span class="text-tertiary">if</span> (result == <span class="text-primary-fixed">null</span>) {
+        result = computeHeavyTask(key);
+        memo.put(key, result);
+      }
+    }
+  }
+  <span class="text-tertiary">return</span> result;
+}</code></pre>
+</div>
+<!-- Direct Prompt -->
+<div class="bg-surface-container-high/60 rounded-xl p-3">
+<p class="font-body-md text-on-surface font-medium">
+        Under the Java Memory Model (JMM), which declaration is strictly required for the <code class="px-1.5 py-0.5 rounded bg-surface-container-lowest text-primary font-mono text-label-sm">memo</code> reference to guarantee thread-safe visibility without partial object construction leaks?
+      </p>
+</div>
+<!-- Interactive Answer Radio Options -->
+<div class="space-y-2.5 pt-1" id="options-group">
+<!-- Option A -->
+<label class="option-card flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-high hover:bg-surface-bright cursor-pointer transition-all">
+<input class="mt-0.5 text-primary focus:ring-0 focus:outline-none" name="exam_q14" onchange="selectOption(this)" type="radio" value="A">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">OPTION A</span>
+</div>
+<p class="text-body-md text-on-surface mt-0.5 leading-snug">
+            Declare <code class="text-secondary font-mono text-label-sm">memo</code> with the <code class="text-secondary font-mono text-label-sm">volatile</code> modifier to establish a happens-before relationship.
+          </p>
+</div>
+</label>
+<!-- Option B -->
+<label class="option-card flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-high hover:bg-surface-bright cursor-pointer transition-all">
+<input class="mt-0.5 text-primary focus:ring-0 focus:outline-none" name="exam_q14" onchange="selectOption(this)" type="radio" value="B">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">OPTION B</span>
+</div>
+<p class="text-body-md text-on-surface mt-0.5 leading-snug">
+            Mark <code class="text-secondary font-mono text-label-sm">computeIfAbsent()</code> directly as <code class="text-secondary font-mono text-label-sm">final native</code> to bypass cache invalidation.
+          </p>
+</div>
+</label>
+<!-- Option C -->
+<label class="option-card flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-high hover:bg-surface-bright cursor-pointer transition-all">
+<input class="mt-0.5 text-primary focus:ring-0 focus:outline-none" name="exam_q14" onchange="selectOption(this)" type="radio" value="C">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">OPTION C</span>
+</div>
+<p class="text-body-md text-on-surface mt-0.5 leading-snug">
+            Enclose the entire Map instance in a <code class="text-secondary font-mono text-label-sm">ThreadLocal&lt;Map&lt;K,V&gt;&gt;</code> envelope.
+          </p>
+</div>
+</label>
+<!-- Option D -->
+<label class="option-card flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-high hover:bg-surface-bright cursor-pointer transition-all">
+<input class="mt-0.5 text-primary focus:ring-0 focus:outline-none" name="exam_q14" onchange="selectOption(this)" type="radio" value="D">
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">OPTION D</span>
+</div>
+<p class="text-body-md text-on-surface mt-0.5 leading-snug">
+            No further modifier is required because synchronized blocks implicitly fence reordering globally.
+          </p>
+</div>
+</label>
+</div>
+</div>
+<!-- Bottom Question Palette Quick-Strip Section -->
+<div class="bg-surface-container rounded-xl p-3.5 space-y-2.5 shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider font-semibold">Question Quick Palette</span>
+<div class="flex items-center gap-3 font-label-sm text-label-sm">
+<span class="flex items-center gap-1 text-on-surface"><span class="w-2.5 h-2.5 rounded bg-primary-container inline-block"></span> 13 Solved</span>
+<span class="flex items-center gap-1 text-tertiary"><span class="w-2.5 h-2.5 rounded bg-tertiary-container inline-block"></span> 2 Flagged</span>
+<span class="flex items-center gap-1 text-on-surface-variant"><span class="w-2.5 h-2.5 rounded bg-surface-container-high inline-block"></span> 25 Left</span>
+</div>
+</div>
+<!-- Horizontally Scrollable 40-question strip -->
+<div class="flex items-center gap-1.5 overflow-x-auto py-1 scroll-smooth no-scrollbar">
+<!-- 1-13 Answered (Indigo style) -->
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">1</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">2</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">3</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-semibold flex items-center justify-center relative">
+        4
+        <span class="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 bg-tertiary rounded-full"></span>
+</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">5</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">6</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">7</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">8</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">9</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">10</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">11</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">12</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center justify-center">13</button>
+<!-- 14 Current Active Question -->
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shadow-lg ring-2 ring-primary-fixed" id="palette-14">14</button>
+<!-- 15 Flagged -->
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-semibold flex items-center justify-center relative">
+        15
+        <span class="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 bg-tertiary rounded-full"></span>
+</button>
+<!-- 16 - 40 Unanswered Slate -->
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">16</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">17</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">18</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">19</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">20</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">21</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">22</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">23</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">24</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">25</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">26</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">27</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">28</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">29</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">30</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">31</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">32</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">33</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">34</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">35</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">36</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">37</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">38</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">39</button>
+<button class="flex-shrink-0 w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center justify-center">40</button>
+</div>
+</div>
+<!-- Bottom Locked Action Bar -->
+<div class="bg-surface-container-lowest rounded-xl p-3 space-y-2 shadow-sm"><div class="flex items-center justify-between cursor-pointer" onclick="openTelemetryModal()" title="Click to Open Kernel IPC &amp; Socket Diagnostics"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">dns</span><span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider font-semibold">5-OS Kernel &amp; IPC/Socket Telemetry</span></div><div class="flex items-center gap-2"><button type="button" onclick="event.stopPropagation(); openTelemetryModal();" class="flex items-center gap-1 px-2 py-0.5 rounded bg-primary/10 hover:bg-primary text-primary hover:text-on-primary font-label-sm text-label-sm transition-all border border-primary/20"><span class="material-symbols-outlined text-[13px]">tune</span><span>Diagnostics</span></button><span class="font-label-sm text-label-sm text-secondary font-mono flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>SYNCED</span></div></div><div class="grid grid-cols-2 gap-1.5 font-label-sm text-label-sm cursor-pointer" onclick="openTelemetryModal()"><div class="flex items-center justify-between px-2 py-1 rounded bg-surface-container"><span class="text-on-surface-variant">Process</span><span class="font-mono text-secondary font-medium">PID 4092 Locked</span></div><div class="flex items-center justify-between px-2 py-1 rounded bg-surface-container"><span class="text-on-surface-variant">Memory</span><span class="font-mono text-primary font-medium">184/256MB</span></div><div class="flex items-center justify-between px-2 py-1 rounded bg-surface-container"><span class="text-on-surface-variant">File System</span><span class="font-mono text-secondary font-medium">Auto-Sync R/W</span></div><div class="flex items-center justify-between px-2 py-1 rounded bg-surface-container"><span class="text-on-surface-variant">I/O</span><span class="font-mono text-secondary font-medium">Cam+Mic Active</span></div><div class="col-span-2 flex items-center justify-between px-2 py-1 rounded bg-surface-container"><span class="text-on-surface-variant">Security</span><span class="font-mono text-tertiary font-medium">Enclave Sealed</span></div></div><div class="flex flex-col gap-1 pt-1 font-label-sm text-label-sm text-on-surface-variant cursor-pointer" onclick="openTelemetryModal()"><div class="flex items-center justify-between"><span>IPC Bus</span><span class="font-mono text-on-surface" id="card-ipc-val">ipc://exam-bus <span class="text-secondary font-semibold">• 0.4ms</span></span></div><div class="flex items-center justify-between"><span>Socket Endpoint</span><span class="font-mono text-on-surface truncate" id="card-ws-val">wss://live.examos.edu/stream <span class="text-secondary font-semibold">• 24ms Sync</span></span></div></div></div><div class="bg-surface-container-high/90 backdrop-blur-md rounded-xl p-3 shadow-lg flex items-center justify-between gap-2">
+<!-- Previous Question -->
+<button class="min-h-[44px] px-3.5 rounded-lg bg-surface-container hover:bg-surface-bright text-on-surface font-label-md text-label-md flex items-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Previous</span>
+</button>
+<!-- Save & Next Actions -->
+<div class="flex items-center gap-2">
+<!-- Next Question Button -->
+<button class="min-h-[44px] px-4 rounded-lg bg-primary-container hover:bg-primary text-on-primary-container hover:text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1.5 transition-all shadow-md">
+<span>Next Question</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<!-- Terminal Submit Exam Button -->
+<button class="min-h-[44px] px-3 rounded-lg bg-error-container/40 hover:bg-error-container text-error hover:text-on-error-container font-label-md text-label-md transition-colors flex items-center gap-1" onclick="confirmSubmitModal()" title="Submit Assessment Early">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Finish</span>
+</button>
+</div>
+</div>
+<!-- Subtle Security Footnote -->
+<div class="flex items-center justify-center gap-2 text-on-surface-variant font-label-sm text-label-sm opacity-70">
+<span class="material-symbols-outlined text-[14px]">terminal</span>
+<span>OS HARDENED CONTAINER · RE-AUTHENTICATION CHECKSUM 0x9AF2</span>
+</div>
+</div>
+<script>
+  // Countdown Timer Micro-behavior
+  let totalSeconds = 1 * 3600 + 24 * 60 + 18;
+  const countdownEl = document.getElementById('countdown');
+  setInterval(() => {
+    if (totalSeconds > 0) {
+      totalSeconds--;
+      const hours = String(Math.floor(totalSeconds / 3600)).padStart(2, '0');
+      const minutes = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+      const seconds = String(totalSeconds % 60).padStart(2, '0');
+      if (countdownEl) countdownEl.textContent = `${hours}:${minutes}:${seconds}`;
+    }
+  }, 1000);
+
+  // Dynamic Radio Option Visual Styling & Autosave Feedback
+  function selectOption(radioInput) {
+    const parentContainer = document.getElementById('options-group');
+    const cards = parentContainer.querySelectorAll('.option-card');
+    cards.forEach(c => {
+      c.classList.remove('bg-primary-container/20', 'shadow-inner');
+      c.classList.add('bg-surface-container-high');
+    });
+
+    const currentCard = radioInput.closest('.option-card');
+    if (currentCard) {
+      currentCard.classList.remove('bg-surface-container-high');
+      currentCard.classList.add('bg-primary-container/20', 'shadow-inner');
+    }
+
+    // Trigger Instant Autosave pulse
+    const autosave = document.getElementById('autosave-tag');
+    if (autosave) {
+      autosave.textContent = 'Saving...';
+      autosave.parentElement.classList.add('animate-pulse');
+      setTimeout(() => {
+        autosave.textContent = 'Auto-saved just now';
+        autosave.parentElement.classList.remove('animate-pulse');
+      }, 700);
+    }
+  }
+
+  // Flag Question for Review Toggle
+  let isFlagged = false;
+  function toggleFlag() {
+    isFlagged = !isFlagged;
+    const flagBtn = document.getElementById('flag-btn');
+    const flagIcon = document.getElementById('flag-icon');
+    const flagText = document.getElementById('flag-text');
+    const q14Palette = document.getElementById('palette-14');
+
+    if (isFlagged) {
+      flagIcon.textContent = 'bookmark';
+      flagIcon.style.fontVariationSettings = "'FILL' 1";
+      flagBtn.classList.add('bg-tertiary-container', 'text-on-tertiary-container');
+      flagText.textContent = 'Flagged';
+      if (q14Palette) {
+        q14Palette.classList.add('bg-tertiary', 'text-on-tertiary');
+      }
+    } else {
+      flagIcon.textContent = 'bookmark_border';
+      flagIcon.style.fontVariationSettings = "'FILL' 0";
+      flagBtn.classList.remove('bg-tertiary-container', 'text-on-tertiary-container');
+      flagText.textContent = 'Flag';
+      if (q14Palette) {
+        q14Palette.classList.remove('bg-tertiary', 'text-on-tertiary');
+      }
+    }
+  }
+
+  function confirmSubmitModal() {
+    alert("Exam Lockdown Notification:\nYou have 26 unanswered questions remaining. Are you certain you want to commit and finalize your submission?");
+  }
+</script><div id="telemetry-modal" class="fixed inset-0 z-50 flex items-center justify-center p-3 bg-surface-container-lowest/80 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-300"><div class="relative w-full max-w-lg bg-surface-container-high rounded-xl border border-outline-variant shadow-2xl p-4 flex flex-col gap-3.5 max-h-[92vh] overflow-y-auto"><div class="flex items-start justify-between border-b border-surface-container pb-3"><div><div class="flex items-center gap-2"><span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-secondary-container/20 text-secondary font-semibold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>SECURE ENCLAVE BUS</span><span class="font-label-sm text-label-sm text-tertiary font-mono">DIAG-SIM v4.2</span></div><h3 class="font-headline-sm text-headline-sm text-on-surface mt-1">IPC &amp; Socket Latency Simulator</h3><p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 font-mono">Target: <span class="text-primary">ipc://exam-bus</span> • <span class="text-secondary">wss://live.examos.edu/stream</span></p></div><button type="button" onclick="closeTelemetryModal()" aria-label="Close Diagnostics Modal" class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-bright text-on-surface flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[18px]">close</span></button></div><div class="grid grid-cols-2 gap-2"><div class="p-2.5 rounded-lg bg-surface-container-lowest flex flex-col gap-0.5"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">IPC Shm Latency</span><span class="material-symbols-outlined text-[14px] text-secondary">memory</span></div><div class="flex items-baseline gap-1 mt-1"><span class="font-timer-display text-[22px] font-bold text-secondary" id="sim-metric-ipc">0.4</span><span class="font-label-sm text-label-sm text-on-surface-variant">ms</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">Shared RAM zero-copy</span></div><div class="p-2.5 rounded-lg bg-surface-container-lowest flex flex-col gap-0.5"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">WebSocket RTT</span><span class="material-symbols-outlined text-[14px] text-primary">wifi_tethering</span></div><div class="flex items-baseline gap-1 mt-1"><span class="font-timer-display text-[22px] font-bold text-primary" id="sim-metric-ws">24</span><span class="font-label-sm text-label-sm text-on-surface-variant">ms</span></div><span class="font-label-sm text-label-sm text-on-surface-variant" id="sim-metric-profile-label">Campus Fiber • Synced</span></div><div class="p-2.5 rounded-lg bg-surface-container-lowest flex flex-col gap-0.5"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Jitter Variance</span><span class="material-symbols-outlined text-[14px] text-tertiary">show_chart</span></div><div class="flex items-baseline gap-1 mt-1"><span class="font-timer-display text-[22px] font-bold text-tertiary" id="sim-metric-jitter">±1.2</span><span class="font-label-sm text-label-sm text-on-surface-variant">ms</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">Clock drift nominal</span></div><div class="p-2.5 rounded-lg bg-surface-container-lowest flex flex-col gap-0.5"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Packet Loss / Queue</span><span class="material-symbols-outlined text-[14px] text-secondary">swap_vert</span></div><div class="flex items-baseline gap-1 mt-1"><span class="font-timer-display text-[22px] font-bold text-on-surface" id="sim-metric-loss">0.00%</span><span class="font-label-sm text-label-sm text-on-surface-variant">(4/128)</span></div><span class="font-label-sm text-label-sm text-secondary font-mono" id="sim-metric-status">No Dropped Frames</span></div></div><div class="flex flex-col gap-1.5"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface font-semibold uppercase tracking-wider">Network Condition Profile</span><span class="font-label-sm text-label-sm text-primary font-mono" id="selected-profile-badge">Active: OPTIMAL</span></div><div class="grid grid-cols-2 gap-1.5"><button type="button" onclick="applyPreset('optimal', 0.4, 12, '±0.8', '0.00%', 'Optimal / Fiber (12ms)')" class="preset-btn text-left p-2 rounded-lg bg-surface-container hover:bg-surface-bright border border-primary/40 transition-colors"><div class="font-label-sm text-label-sm font-semibold text-primary">Fiber / Optimal</div><div class="font-mono text-label-sm text-on-surface-variant mt-0.5">RTT: 12ms • 0% drop</div></button><button type="button" onclick="applyPreset('campus', 0.6, 45, '±3.4', '0.04%', 'Campus WiFi (45ms)')" class="preset-btn text-left p-2 rounded-lg bg-surface-container hover:bg-surface-bright border border-transparent transition-colors"><div class="font-label-sm text-label-sm font-semibold text-on-surface">Campus WiFi</div><div class="font-mono text-label-sm text-on-surface-variant mt-0.5">RTT: 45ms • Normal</div></button><button type="button" onclick="applyPreset('congested', 1.8, 180, '±26.1', '1.85%', 'Congested / Jitter (180ms)')" class="preset-btn text-left p-2 rounded-lg bg-surface-container hover:bg-surface-bright border border-transparent transition-colors"><div class="font-label-sm text-label-sm font-semibold text-tertiary">Congested Jitter</div><div class="font-mono text-label-sm text-on-surface-variant mt-0.5">RTT: 180ms • ±26ms</div></button><button type="button" onclick="applyPreset('degraded', 6.4, 420, '±94.0', '12.4%', 'Kernel Degradation / Packet Drop')" class="preset-btn text-left p-2 rounded-lg bg-surface-container hover:bg-surface-bright border border-transparent transition-colors"><div class="font-label-sm text-label-sm font-semibold text-error">Kernel Drop</div><div class="font-mono text-label-sm text-on-surface-variant mt-0.5">RTT: 420ms • Fallback</div></button></div></div><div class="p-3 rounded-lg bg-surface-container flex items-center justify-between gap-3"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[18px]">shield</span><div class="flex flex-col"><span class="font-label-sm text-label-sm font-semibold text-on-surface">Fallback to Local IPC Cache</span><span class="font-label-sm text-label-sm text-on-surface-variant">Auto-switch buffer if WS exceeds 250ms threshold</span></div></div><label class="relative inline-flex items-center cursor-pointer"><input type="checkbox" id="fallback-toggle" checked="" class="sr-only peer"><div class="w-9 h-5 bg-surface-container-high rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div></label></div><div class="flex flex-col gap-1.5"><div class="flex items-center justify-between"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-primary text-[14px]">terminal</span><span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface">Live Enclave Packet Stream Log</span></div><button type="button" onclick="simulatePing()" class="px-2 py-1 rounded bg-primary-container hover:bg-primary text-on-primary-container hover:text-on-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 transition-all shadow-sm"><span class="material-symbols-outlined text-[13px]">send</span><span>Simulate Ping Packet</span></button></div><div id="terminal-log-stream" class="bg-surface-container-lowest rounded-lg p-2.5 font-mono text-[11px] leading-relaxed max-h-36 overflow-y-auto space-y-1 text-on-surface-variant border border-surface-container"><div class="flex items-center justify-between text-secondary"><span>[14:24:18.012] OUTGOING SYN -&gt; wss://live.examos.edu</span><span class="text-secondary font-bold">+12ms</span></div><div class="flex items-center justify-between text-on-surface"><span>[14:24:18.024] INCOMING ACK &lt;- PROTOCOL_V3_ENCLAVE_STREAM</span><span class="text-primary font-bold">OK</span></div><div class="flex items-center justify-between text-on-surface-variant"><span>[14:24:18.150] IPC SHM_READ mem_block=0x7FFF9A</span><span class="text-secondary font-bold">0.4ms</span></div><div class="flex items-center justify-between text-tertiary"><span>[14:24:18.280] WS HEARTBEAT sequence_no=4812</span><span class="text-secondary font-bold">24ms</span></div><div class="flex items-center justify-between text-secondary"><span>[14:24:18.420] CHECKSUM_VERIFIED sha256:0x9AF2</span><span class="text-secondary font-bold">100% MATCH</span></div></div></div><div class="flex items-center justify-between gap-2 pt-2 border-t border-surface-container"><button type="button" onclick="resetNominalTelemetry()" class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors">Reset to Nominal</button><button type="button" onclick="commitSimulatedTelemetry()" class="px-4 py-2 rounded-lg bg-primary hover:bg-primary-fixed text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1.5 transition-all shadow-md"><span>Apply &amp; Sync Kernel</span><span class="material-symbols-outlined text-[16px]">check_circle</span></button></div></div></div></main>
+
+</body></html>

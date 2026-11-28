@@ -1,0 +1,7 @@
+{
+  "name": "examos-frontend",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-frontend.js"
+  }
+}

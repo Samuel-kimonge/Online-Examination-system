@@ -1,0 +1,285 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_blank" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { 'colors': { 'surface-bright': '#31394d', 'on-background': '#dae2fd', 'surface-dim': '#0b1326', 'tertiary': '#ffb95f', 'on-primary-fixed': '#0f0069', 'on-secondary': '#003824', 'on-primary-fixed-variant': '#3323cc', 'secondary-fixed': '#6ffbbe', 'surface': '#0b1326', 'tertiary-fixed': '#ffddb8', 'secondary-container': '#00a572', 'on-primary-container': '#dad7ff', 'on-tertiary': '#472a00', 'tertiary-container': '#885500', 'on-surface': '#dae2fd', 'surface-container-high': '#222a3d', 'on-secondary-container': '#00311f', 'on-error': '#690005', 'primary-fixed': '#e2dfff', 'on-secondary-fixed': '#002113', 'secondary': '#4edea3', 'primary-container': '#4f46e5', 'on-surface-variant': '#c7c4d8', 'surface-tint': '#c3c0ff', 'outline-variant': '#464555', 'inverse-primary': '#4d44e3', 'on-error-container': '#ffdad6', 'tertiary-fixed-dim': '#ffb95f', 'secondary-fixed-dim': '#4edea3', 'primary-fixed-dim': '#c3c0ff', 'inverse-surface': '#dae2fd', 'inverse-on-surface': '#283044', 'on-tertiary-container': '#ffd4a4', 'on-secondary-fixed-variant': '#005236', 'on-primary': '#1d00a5', 'surface-container': '#171f33', 'surface-container-low': '#131b2e', 'outline': '#918fa1', 'surface-container-highest': '#2d3449', 'surface-variant': '#2d3449', 'error': '#ffb4ab', 'on-tertiary-fixed-variant': '#653e00', 'background': '#0b1326', 'on-tertiary-fixed': '#2a1700', 'error-container': '#93000a', 'primary': '#c3c0ff', 'surface-container-lowest': '#060e20' }, 'borderRadius': { 'DEFAULT': '0.125rem', 'lg': '0.25rem', 'xl': '0.5rem', 'full': '0.75rem' }, 'spacing': { 'margin': '1.5rem', 'space-lg': '1.5rem', 'gutter': '1.25rem', 'space-xl': '2.5rem', 'space-md': '1rem', 'space-sm': '0.5rem', 'space-xs': '0.25rem' }, 'fontFamily': { 'label-lg': ['JetBrains Mono'], 'headline-lg': ['Space Grotesk'], 'display-lg': ['Space Grotesk'], 'headline-lg-mobile': ['Space Grotesk'], 'headline-md': ['Space Grotesk'], 'body-md': ['Inter'], 'display-lg-mobile': ['Space Grotesk'], 'body-sm': ['Inter'], 'body-lg': ['Inter'], 'label-md': ['JetBrains Mono'], 'label-sm': ['JetBrains Mono'], 'timer-display': ['JetBrains Mono'], 'headline-sm': ['Space Grotesk'] }, 'fontSize': { 'label-lg': ['14px', {'lineHeight': '20px', 'letterSpacing': '0.02em', 'fontWeight': '500'}], 'headline-lg': ['30px', {'lineHeight': '38px', 'letterSpacing': '-0.015em', 'fontWeight': '600'}], 'display-lg': ['40px', {'lineHeight': '48px', 'letterSpacing': '-0.02em', 'fontWeight': '700'}], 'headline-lg-mobile': ['24px', {'lineHeight': '32px', 'fontWeight': '600'}], 'headline-md': ['22px', {'lineHeight': '30px', 'fontWeight': '600'}], 'body-md': ['14px', {'lineHeight': '22px', 'fontWeight': '400'}], 'display-lg-mobile': ['28px', {'lineHeight': '36px', 'letterSpacing': '-0.01em', 'fontWeight': '700'}], 'body-sm': ['12px', {'lineHeight': '18px', 'fontWeight': '400'}], 'body-lg': ['16px', {'lineHeight': '26px', 'fontWeight': '400'}], 'label-md': ['12px', {'lineHeight': '16px', 'letterSpacing': '0.04em', 'fontWeight': '500'}], 'label-sm': ['10px', {'lineHeight': '14px', 'letterSpacing': '0.06em', 'fontWeight': '600'}], 'timer-display': ['32px', {'lineHeight': '36px', 'letterSpacing': '-0.03em', 'fontWeight': '700'}], 'headline-sm': ['18px', {'lineHeight': '26px', 'fontWeight': '600'}] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md pt-safe pb-safe flex flex-col min-h-screen"><main class="flex flex-col relative w-full bg-surface min-h-screen"><div class="flex flex-col w-full px-4 pb-8 space-y-5">
+<!-- Top Shield Branding & Protocol Status -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center space-x-2">
+<div class="w-9 h-9 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">shield_lock</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface leading-tight tracking-tight">SentinEx</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">v4.8 Sentinel OS</span>
+</div>
+</div>
+<div class="flex items-center space-x-1.5 px-2.5 py-1 bg-surface-container-high rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Enclave Live</span>
+</div>
+</div>
+<!-- Role Selector Switch -->
+<div class="bg-surface-container-lowest p-1 rounded-xl flex items-center shadow-inner">
+<button class="flex-1 py-2 rounded-lg font-label-md text-label-md font-medium text-center transition-all bg-primary-container text-on-primary-container shadow-sm flex items-center justify-center space-x-1.5" id="role-candidate">
+<span class="material-symbols-outlined text-[16px]">school</span>
+<span>Student / Candidate</span>
+</button>
+<button class="flex-1 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant font-medium text-center transition-all hover:text-on-surface flex items-center justify-center space-x-1.5" id="role-proctor">
+<span class="material-symbols-outlined text-[16px]">security</span>
+<span>Instructor / Proctor</span>
+</button>
+</div>
+<!-- Biometric Verification Card (Hero Visual Component) -->
+<div class="bg-surface-container rounded-xl p-4 flex flex-col items-center relative overflow-hidden shadow-md">
+<div class="w-full flex items-center justify-between mb-3">
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">face_unlock</span>
+<span class="font-label-md text-label-md uppercase text-on-surface font-semibold tracking-wide">Live Biometric Scan</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">30 FPS Stream</span>
+</div>
+<!-- Viewfinder Frame with Glow & Scanline -->
+<div class="relative w-44 h-44 rounded-full p-1 bg-gradient-to-tr from-primary via-surface-container-highest to-secondary flex items-center justify-center shadow-lg my-1">
+<div class="relative w-full h-full rounded-full overflow-hidden bg-surface-dim flex items-center justify-center">
+<!-- Live Candidate Placeholder Image -->
+<img class="w-full h-full object-cover" data-alt="Close up realistic portrait photo of a focused university student examinee in a dimly lit modern study room with blue cybersecurity lighting reflections on glasses, high fidelity webcam test frame with slight digital grain and subtle scan target indicators" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUzER_SSUQ-NUKaQDMEKPpr1X-dstEswatJf9pneUs5r8tfxYbJmaMPDkFwsMEJqHZD1JwDXgn49JNYWMQ7_A81p1cE6gXhf1nfv4SzuVhecUrS0GNioZdCpy2ooIUTeqkWlyvQxWnjYsp5xW4B6dGvwU_WQn68R2lsocMs_5D3rML2ucRbj-gxT2liwG805gmRpaTndmBBTYgd-S79RXKMXFdzspUPLM1XwdloFM">
+<!-- Scanning Grid Overlay -->
+<div class="absolute inset-0 bg-gradient-to-b from-primary/10 via-transparent to-secondary/15 pointer-events-none"></div>
+<!-- Animated Scan Line -->
+<div class="absolute w-full h-0.5 bg-secondary shadow-[0_0_8px_#4edea3] top-1/4 transition-all duration-1000 ease-in-out pointer-events-none" id="scan-line"></div>
+<!-- Bounding Box Reticles -->
+<div class="absolute inset-4 pointer-events-none border-dashed border-2 border-primary/40 rounded-full"></div>
+</div>
+<!-- Floating Verified Checkmark -->
+<div class="absolute -bottom-1 -right-1 w-9 h-9 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Match Precision Pill Badge -->
+<div class="mt-3 flex items-center space-x-2 bg-surface-container-high px-3 py-1.5 rounded-full">
+<div class="flex items-center space-x-1 text-secondary">
+<span class="material-symbols-outlined text-[15px]">verified</span>
+<span class="font-label-md text-label-md font-bold text-secondary">99.4%</span>
+</div>
+<span class="text-on-surface-variant font-body-sm text-body-sm">| Liveness Confirmed</span>
+</div>
+</div>
+<!-- Credentials Form -->
+<div class="bg-surface-container rounded-xl p-4 space-y-3.5 shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Institutional Credentials</span>
+<span class="font-label-sm text-label-sm text-primary">Keycard / SAML Active</span>
+</div>
+<!-- Institution ID Field -->
+<div class="space-y-1">
+<label class="block font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Exam Roll No. / Institutional ID</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline text-[18px]">badge</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-label-md text-label-md py-2.5 pl-10 pr-3 rounded-lg focus:outline-none cursor-default shadow-inner" readonly="" type="text" value="MIT-2024-ENG-88219">
+<span class="material-symbols-outlined absolute right-3 text-secondary text-[18px]">check_circle</span>
+</div>
+</div>
+<!-- Cryptographic Passkey Field -->
+<div class="space-y-1">
+<label class="block font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Hardware Token &amp; MFA Seed</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline text-[18px]">key</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-label-md text-label-md py-2.5 pl-10 pr-10 rounded-lg focus:outline-none cursor-default shadow-inner" readonly="" type="password" value="••••••••••••••••">
+<span class="material-symbols-outlined absolute right-3 text-primary text-[18px]">lock</span>
+</div>
+</div>
+</div>
+<!-- Pre-Flight Hardware Lockdown Readiness Matrix -->
+<div class="space-y-2.5">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold">Pre-Flight Hardware Check</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">4 / 4 Passed</span>
+</div>
+<!-- 2x2 Diagnostics Grid -->
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Item 1: Camera -->
+<div class="bg-surface-container p-3 rounded-lg flex flex-col justify-between space-y-2 shadow-sm">
+<div class="flex items-center justify-between">
+<div class="w-7 h-7 rounded bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">videocam</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Primary Camera</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">Verified Active</span>
+</div>
+</div>
+<!-- Item 2: Microphone -->
+<div class="bg-surface-container p-3 rounded-lg flex flex-col justify-between space-y-2 shadow-sm">
+<div class="flex items-center justify-between">
+<div class="w-7 h-7 rounded bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">mic</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Microphone Input</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">Calibrated (-12dB)</span>
+</div>
+</div>
+<!-- Item 3: Dual Monitors -->
+<div class="bg-surface-container p-3 rounded-lg flex flex-col justify-between space-y-2 shadow-sm">
+<div class="flex items-center justify-between">
+<div class="w-7 h-7 rounded bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Multi-Display</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">0 Secondary Detected</span>
+</div>
+</div>
+<!-- Item 4: Lockdown Sandbox -->
+<div class="bg-surface-container p-3 rounded-lg flex flex-col justify-between space-y-2 shadow-sm">
+<div class="flex items-center justify-between">
+<div class="w-7 h-7 rounded bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Browser Enclave</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">Armed &amp; Sandboxed</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Authorization Action -->
+<div class="bg-surface-container rounded-xl p-4 space-y-3 shadow-sm">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center space-x-1.5">
+      <span class="material-symbols-outlined text-primary text-[16px]">memory</span>
+      <span class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold">5-OS Kernel &amp; IPC/Socket Pre-Flight</span>
+    </div>
+    <span class="font-label-sm text-label-sm text-secondary font-semibold">5 / 5 Ready</span>
+  </div>
+  <div class="space-y-1.5">
+    <div class="bg-surface-container-lowest px-2.5 py-1.5 rounded-lg flex items-center justify-between">
+      <div class="flex items-center space-x-2 min-w-0">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        <span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">1. Process Mgmt</span>
+      </div>
+      <span class="font-label-sm text-label-sm text-secondary truncate">PID Enclave Isolated</span>
+    </div>
+    <div class="bg-surface-container-lowest px-2.5 py-1.5 rounded-lg flex items-center justify-between">
+      <div class="flex items-center space-x-2 min-w-0">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        <span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">2. Memory Mgmt</span>
+      </div>
+      <span class="font-label-sm text-label-sm text-secondary truncate">256MB Locked Heap</span>
+    </div>
+    <div class="bg-surface-container-lowest px-2.5 py-1.5 rounded-lg flex items-center justify-between">
+      <div class="flex items-center space-x-2 min-w-0">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        <span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">3. File System</span>
+      </div>
+      <span class="font-label-sm text-label-sm text-secondary truncate">Read-Only Encrypted Vol</span>
+    </div>
+    <div class="bg-surface-container-lowest px-2.5 py-1.5 rounded-lg flex items-center justify-between">
+      <div class="flex items-center space-x-2 min-w-0">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        <span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">4. I/O Devices</span>
+      </div>
+      <span class="font-label-sm text-label-sm text-secondary truncate">Cam/Mic/Display Hooked</span>
+    </div>
+    <div class="bg-surface-container-lowest px-2.5 py-1.5 rounded-lg flex items-center justify-between">
+      <div class="flex items-center space-x-2 min-w-0">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        <span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">5. Security &amp; Net</span>
+      </div>
+      <span class="font-label-sm text-label-sm text-secondary truncate">TLS 1.3 + Kernel Lock</span>
+    </div>
+  </div>
+  <div class="pt-2 border-t border-outline-variant/30 space-y-1">
+    <div class="flex items-center justify-between font-label-sm text-label-sm">
+      <span class="text-on-surface-variant">IPC Bus: <span class="text-primary">ipc://auth-enclave</span></span>
+      <span class="text-secondary font-semibold">• Ready</span>
+    </div>
+    <div class="flex items-center justify-between font-label-sm text-label-sm">
+      <span class="text-on-surface-variant truncate pr-2">Socket: <span class="text-primary">wss://enclave.examos.edu/v4/sync</span></span>
+      <span class="text-secondary font-semibold shrink-0">• 14ms Handshake</span>
+    </div>
+  </div>
+</div><div class="pt-2 flex flex-col space-y-3">
+<button class="w-full h-12 bg-primary-container text-on-primary-container rounded-lg font-headline-sm text-headline-sm flex items-center justify-center space-x-2 shadow-md hover:opacity-95 active:scale-[0.99] transition-all" id="auth-button">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+<span>Authorize &amp; Enter Session</span>
+</button>
+<!-- Cryptographic Verification & Disclaimer Footer -->
+<div class="flex flex-col items-center text-center space-y-1">
+<div class="flex items-center space-x-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">lock</span>
+<span>256-Bit TLS End-to-End Quantum Resistant Lock</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline px-4">
+        Entering initiates full lockdown telemetry. Screen captures, window-switching, and unauthorized background processes are flagged immediately.
+      </p>
+</div>
+</div>
+</div>
+<script>
+  (function initPortalInteractions() {
+    const roleCandidate = document.getElementById('role-candidate');
+    const roleProctor = document.getElementById('role-proctor');
+    const authBtn = document.getElementById('auth-button');
+    const scanLine = document.getElementById('scan-line');
+
+    let currentRole = 'candidate';
+
+    function setRole(role) {
+      currentRole = role;
+      if (role === 'candidate') {
+        roleCandidate.className = 'flex-1 py-2 rounded-lg font-label-md text-label-md font-medium text-center transition-all bg-primary-container text-on-primary-container shadow-sm flex items-center justify-center space-x-1.5';
+        roleProctor.className = 'flex-1 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant font-medium text-center transition-all hover:text-on-surface flex items-center justify-center space-x-1.5';
+      } else {
+        roleProctor.className = 'flex-1 py-2 rounded-lg font-label-md text-label-md font-medium text-center transition-all bg-primary-container text-on-primary-container shadow-sm flex items-center justify-center space-x-1.5';
+        roleCandidate.className = 'flex-1 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant font-medium text-center transition-all hover:text-on-surface flex items-center justify-center space-x-1.5';
+      }
+    }
+
+    if (roleCandidate && roleProctor) {
+      roleCandidate.addEventListener('click', () => setRole('candidate'));
+      roleProctor.addEventListener('click', () => setRole('proctor'));
+    }
+
+    if (scanLine) {
+      let down = true;
+      setInterval(() => {
+        if (down) {
+          scanLine.style.top = '75%';
+        } else {
+          scanLine.style.top = '25%';
+        }
+        down = !down;
+      }, 1600);
+    }
+
+    if (authBtn) {
+      authBtn.addEventListener('click', () => {
+        if (window.ExamOS?.configured) return;
+        authBtn.classList.add('opacity-80');
+        const originalText = authBtn.innerHTML;
+        authBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">refresh</span><span>Connecting to Secure Enclave...</span>';
+        setTimeout(() => {
+          authBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] text-secondary">check_circle</span><span>Session Initialized</span>';
+          setTimeout(() => {
+            authBtn.innerHTML = originalText;
+            authBtn.classList.remove('opacity-80');
+          }, 1800);
+        }, 1200);
+      });
+    }
+  })();
+</script></main>
+
+</body></html>

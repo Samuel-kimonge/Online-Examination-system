@@ -1,0 +1,14 @@
+{
+  "buildCommand": "node scripts/build-frontend.js",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/", "destination": "/student_dashboard_exam_readiness/code.html" },
+    { "source": "/login", "destination": "/secure_authentication_identity_verification/code.html" },
+    { "source": "/dashboard", "destination": "/student_dashboard_exam_readiness/code.html" },
+    { "source": "/exam", "destination": "/live_exam_workspace_locked_os/code.html" },
+    { "source": "/audit", "destination": "/post_exam_submission_integrity_audit/code.html" },
+    { "source": "/proctor", "destination": "/teacher_proctor_live_invigilation_console/code.html" }
+  ]
+}

@@ -1,0 +1,306 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_stack" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { 'colors': { 'surface-bright': '#31394d', 'on-background': '#dae2fd', 'surface-dim': '#0b1326', 'tertiary': '#ffb95f', 'on-primary-fixed': '#0f0069', 'on-secondary': '#003824', 'on-primary-fixed-variant': '#3323cc', 'secondary-fixed': '#6ffbbe', 'surface': '#0b1326', 'tertiary-fixed': '#ffddb8', 'secondary-container': '#00a572', 'on-primary-container': '#dad7ff', 'on-tertiary': '#472a00', 'tertiary-container': '#885500', 'on-surface': '#dae2fd', 'surface-container-high': '#222a3d', 'on-secondary-container': '#00311f', 'on-error': '#690005', 'primary-fixed': '#e2dfff', 'on-secondary-fixed': '#002113', 'secondary': '#4edea3', 'primary-container': '#4f46e5', 'on-surface-variant': '#c7c4d8', 'surface-tint': '#c3c0ff', 'outline-variant': '#464555', 'inverse-primary': '#4d44e3', 'on-error-container': '#ffdad6', 'tertiary-fixed-dim': '#ffb95f', 'secondary-fixed-dim': '#4edea3', 'primary-fixed-dim': '#c3c0ff', 'inverse-surface': '#dae2fd', 'inverse-on-surface': '#283044', 'on-tertiary-container': '#ffd4a4', 'on-secondary-fixed-variant': '#005236', 'on-primary': '#1d00a5', 'surface-container': '#171f33', 'surface-container-low': '#131b2e', 'outline': '#918fa1', 'surface-container-highest': '#2d3449', 'surface-variant': '#2d3449', 'error': '#ffb4ab', 'on-tertiary-fixed-variant': '#653e00', 'background': '#0b1326', 'on-tertiary-fixed': '#2a1700', 'error-container': '#93000a', 'primary': '#c3c0ff', 'surface-container-lowest': '#060e20' }, 'borderRadius': { 'DEFAULT': '0.125rem', 'lg': '0.25rem', 'xl': '0.5rem', 'full': '0.75rem' }, 'spacing': { 'margin': '1.5rem', 'space-lg': '1.5rem', 'gutter': '1.25rem', 'space-xl': '2.5rem', 'space-md': '1rem', 'space-sm': '0.5rem', 'space-xs': '0.25rem' }, 'fontFamily': { 'label-lg': ['JetBrains Mono'], 'headline-lg': ['Space Grotesk'], 'display-lg': ['Space Grotesk'], 'headline-lg-mobile': ['Space Grotesk'], 'headline-md': ['Space Grotesk'], 'body-md': ['Inter'], 'display-lg-mobile': ['Space Grotesk'], 'body-sm': ['Inter'], 'body-lg': ['Inter'], 'label-md': ['JetBrains Mono'], 'label-sm': ['JetBrains Mono'], 'timer-display': ['JetBrains Mono'], 'headline-sm': ['Space Grotesk'] }, 'fontSize': { 'label-lg': ['14px', {'lineHeight': '20px', 'letterSpacing': '0.02em', 'fontWeight': '500'}], 'headline-lg': ['30px', {'lineHeight': '38px', 'letterSpacing': '-0.015em', 'fontWeight': '600'}], 'display-lg': ['40px', {'lineHeight': '48px', 'letterSpacing': '-0.02em', 'fontWeight': '700'}], 'headline-lg-mobile': ['24px', {'lineHeight': '32px', 'fontWeight': '600'}], 'headline-md': ['22px', {'lineHeight': '30px', 'fontWeight': '600'}], 'body-md': ['14px', {'lineHeight': '22px', 'fontWeight': '400'}], 'display-lg-mobile': ['28px', {'lineHeight': '36px', 'letterSpacing': '-0.01em', 'fontWeight': '700'}], 'body-sm': ['12px', {'lineHeight': '18px', 'fontWeight': '400'}], 'body-lg': ['16px', {'lineHeight': '26px', 'fontWeight': '400'}], 'label-md': ['12px', {'lineHeight': '16px', 'letterSpacing': '0.04em', 'fontWeight': '500'}], 'label-sm': ['10px', {'lineHeight': '14px', 'letterSpacing': '0.06em', 'fontWeight': '600'}], 'timer-display': ['32px', {'lineHeight': '36px', 'letterSpacing': '-0.03em', 'fontWeight': '700'}], 'headline-sm': ['18px', {'lineHeight': '26px', 'fontWeight': '600'}] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)] pt-safe"><div class="h-20 px-gutter flex flex-col justify-center gap-space-xs"><div class="flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go Back" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">arrow_back</span></button><img alt="ExamOS Security Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJe9YaWG3WytM9Si10z_tan0OrIVMCrGqMTf5BtcsCYWzDmj2lkh2HmrA56DKMYNNKcllNK_aRLOt2_fCPD5vIaHIxSf7B_gOE-pEoV6UmmM3ravdDmWa8ZdiaH7Ua5pvh0zX9KmBTrqNHh-_45aFs5B8dC5tP73yYpCJL3Lk_N3wXFSUBaCURwwqRG5NGv9Asz-iah07mX1FYGRWCUTZW4F3BoyojTGlhTc-dQn8"><h1 class="font-headline-sm text-headline-sm tracking-tight text-on-surface truncate">Security Audit Report</h1></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-secondary-container/20 text-secondary font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span><span>ENC-LIVE</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD01koUNLMjNe0sd6uiLt5qI7bWSxCL6sPoAQ7xQVzEb-Tm3t5uk7HWDHiB08DwEUA7WG00hnjMQ5BRK1KSGscnvo_3GTz8GjetRmyDtl3FXeph3R8IzudnMIL-BXVoOb7i7Wxd9OvrpGqIbekDLkk-07laHqPw6IpX-rMcBfF5tTC2MtsLMVm5OJH7uiLiybw-kGbDJ9a9uyqxIlOdq7h1yqDzrxf4n-7HC6we2wo"></div></div><div class="flex items-center justify-between px-1 py-0.5 rounded bg-surface-container-lowest/80"><div class="flex items-center gap-1.5 text-secondary"><span class="material-symbols-outlined text-[14px]">shield_locked</span><span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">SECURE ENCLAVE ACTIVE</span></div><span class="font-label-sm text-label-sm text-tertiary font-mono">STRICT COMPLIANCE</span></div></div></header><main class="flex flex-col relative w-full px-gutter pt-20 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-10 gap-space-md">
+<!-- Cryptographic Success Banner & Seal -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-space-md shadow-xl flex flex-col items-center text-center">
+<!-- Ambient Security Glow Backdrop -->
+<div class="absolute -top-12 -right-12 w-40 h-40 bg-secondary/15 rounded-full blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-10 -left-10 w-36 h-36 bg-primary-container/20 rounded-full blur-2xl pointer-events-none"></div>
+<!-- Animated Verified Crest -->
+<div class="relative w-16 h-16 mb-space-sm flex items-center justify-center">
+<div class="absolute inset-0 rounded-full bg-secondary-container/20 animate-ping opacity-40"></div>
+<div class="relative w-14 h-14 rounded-full bg-secondary flex items-center justify-center text-on-secondary shadow-lg">
+<span class="material-symbols-outlined text-[32px] font-bold" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<!-- Primary Status & Subtitle -->
+<div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-secondary-container/30 text-secondary mb-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Transmission Finalized</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Submission Received</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs mt-1">
+      Encrypted enclave session terminated safely. All keystroke telemetry and assessment payloads are sealed.
+    </p>
+<!-- Cryptographic Hash Container -->
+<div class="w-full mt-space-md p-space-sm bg-surface-container-lowest rounded-lg flex flex-col gap-1 items-center justify-center">
+<div class="flex items-center justify-between w-full text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">fingerprint</span>
+          SHA-256 Ledger Receipt
+        </span>
+<button class="text-primary hover:text-on-primary-container flex items-center gap-1 transition-colors min-h-[32px] px-1" id="copyHashBtn" onclick="copyHash()">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span class="font-label-sm text-label-sm" id="copyText">Copy</span>
+</button>
+</div>
+<div class="font-label-md text-label-md text-primary font-bold tracking-wider select-all py-0.5" id="subHash">
+        EX-SUB-2025-9941-8BC2
+      </div>
+</div>
+</div>
+<!-- Course & Time Execution Meta -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Assessment Record</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5 leading-snug">CS 401: Advanced Distributed Algorithms</h3>
+</div>
+<div class="px-2.5 py-1 rounded bg-surface-bright text-on-surface font-label-sm text-label-sm shrink-0">
+        TERM 2025.1
+      </div>
+</div>
+<!-- Metadata Grid -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Timestamp</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">15:42:09 UTC</span>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+</div>
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Duration</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">1h 42m 18s</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Question Breakdown & Scoring Estimate -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Question Metrics</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Response breakdown &amp; tentative score</p>
+</div>
+<div class="text-right">
+<span class="font-display-lg-mobile text-display-lg-mobile text-secondary font-bold leading-none">92%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase mt-0.5">Est. Accuracy</span>
+</div>
+</div>
+<!-- Inline Progress Visualization Bar -->
+<div class="w-full flex flex-col gap-1.5">
+<div class="w-full h-3 rounded-full bg-surface-container-lowest overflow-hidden flex">
+<div class="h-full bg-secondary" style="width: 90%;" title="Attempted (36)"></div>
+<div class="h-full bg-tertiary" style="width: 5%;" title="Flagged &amp; Resolved (2)"></div>
+<div class="h-full bg-surface-bright" style="width: 5%;" title="Unflagged/Checked"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>40/40 Monitored Tasks</span>
+<span>100% Completed</span>
+</div>
+</div>
+<!-- Stats Matrix Bento -->
+<div class="grid grid-cols-3 gap-space-xs text-center">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-secondary font-bold">38</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Attempted</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-tertiary font-bold">2</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Resolved</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-on-surface-variant font-bold">0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Skipped</span>
+</div>
+</div>
+</div>
+<!-- AI Proctoring Integrity Audit Certificate Card -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-md flex flex-col gap-space-md relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Integrity Audit</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">AUTOMATED TELEMETRY</span>
+</div>
+</div>
+<!-- Trust Grade Pill -->
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-secondary-container text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="font-label-md text-label-md font-bold tracking-wider">GRADE A+</span>
+</div>
+</div>
+<!-- Diagnostic Parameter Rows -->
+<div class="flex flex-col gap-space-sm">
+<!-- Item 1: Facial Match -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">face</span>
+<div>
+<span class="font-body-md text-body-md text-on-surface font-medium block">Facial Continuity</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Biometric match active stream</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md text-secondary font-bold">99.8%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Continuous</span>
+</div>
+</div>
+<!-- Item 2: Audio Anomaly -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">graphic_eq</span>
+<div>
+<span class="font-body-md text-body-md text-on-surface font-medium block">Acoustic Ambient Score</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Frequency anomaly factor</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md text-secondary font-bold">0.02</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Negligible</span>
+</div>
+</div>
+<!-- Item 3: Lockdown & Keystroke Dynamics -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">lock_clock</span>
+<div>
+<span class="font-body-md text-body-md text-on-surface font-medium block">Sandbox Lockdown</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Window blur &amp; tab switches</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md text-secondary font-bold">100%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">0 Violations</span>
+</div>
+</div>
+</div>
+<!-- Cryptographic Signature Verification Notice -->
+<div class="p-space-sm rounded-lg bg-surface-container-highest flex items-start gap-2.5">
+<span class="material-symbols-outlined text-tertiary text-[18px] shrink-0 mt-0.5">policy</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Proctor AI node <span class="font-mono text-on-surface font-medium">prk-node-eu4.prod</span> stamped session integrity. Zero secondary displays or external peripherals were detected.
+      </p>
+</div>
+</div><div class="bg-surface-container rounded-xl p-space-md shadow-md flex flex-col gap-space-sm">
+  <div class="flex items-center justify-between gap-space-sm">
+    <div class="flex items-center gap-2 min-w-0">
+      <span class="material-symbols-outlined text-secondary text-[18px]">memory</span>
+      <h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider font-bold truncate">5-OS Kernel &amp; IPC/Socket Teardown Audit</h4>
+    </div>
+    <span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-sm text-label-sm font-semibold shrink-0">CLEAN EXIT</span>
+  </div>
+  <div class="grid grid-cols-2 gap-space-xs">
+    <div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+      <span class="font-label-sm text-label-sm text-on-surface-variant">Process</span>
+      <span class="font-label-md text-label-md text-secondary font-semibold">Enclave Terminated</span>
+    </div>
+    <div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+      <span class="font-label-sm text-label-sm text-on-surface-variant">Memory</span>
+      <span class="font-label-md text-label-md text-secondary font-semibold">Heap Zeroized</span>
+    </div>
+    <div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+      <span class="font-label-sm text-label-sm text-on-surface-variant">File System</span>
+      <span class="font-label-md text-label-md text-secondary font-semibold">SHA-256 Sealed</span>
+    </div>
+    <div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+      <span class="font-label-sm text-label-sm text-on-surface-variant">I/O Devices</span>
+      <span class="font-label-md text-label-md text-secondary font-semibold">Hooks Released</span>
+    </div>
+    <div class="p-2 rounded-lg bg-surface-container-low flex flex-col col-span-2">
+      <div class="flex items-center justify-between">
+        <span class="font-label-sm text-label-sm text-on-surface-variant">Security</span>
+        <span class="font-label-md text-label-md text-secondary font-semibold">Lockdown Closed</span>
+      </div>
+    </div>
+  </div>
+  <div class="p-space-sm rounded-lg bg-surface-container-lowest flex flex-col gap-1">
+    <div class="flex items-center justify-between gap-2">
+      <span class="font-label-sm text-label-sm text-on-surface-variant">IPC Buffer</span>
+      <span class="font-label-sm text-label-sm text-primary font-mono truncate">ipc://exam-bus • <span class="text-secondary">Flushed</span></span>
+    </div>
+    <div class="flex items-center justify-between gap-2">
+      <span class="font-label-sm text-label-sm text-on-surface-variant">Socket Endpoint</span>
+      <span class="font-label-sm text-label-sm text-primary font-mono truncate">wss://enclave.examos.edu/v4/sync • <span class="text-secondary">FIN_ACK Closed</span></span>
+    </div>
+  </div>
+</div>
+<!-- Faculty Feedback Note -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-xs">
+        DR
+      </div>
+<div>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface block">Dr. Sarah Vance</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Department Lead &amp; Examiner</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic mt-1">
+      "Section 3 coding algorithms have automatically synced to the cluster grading matrix. Official final curved percentiles will be released this Friday at 18:00 UTC."
+    </p>
+</div>
+<!-- Primary Calls to Action -->
+<div class="flex flex-col gap-space-sm mt-space-xs">
+<!-- Download Tamper-Proof Audit Receipt -->
+<button class="w-full min-h-[48px] px-space-md py-3 bg-primary-container hover:bg-inverse-primary text-on-primary-container font-headline-sm text-headline-sm rounded-lg flex items-center justify-center gap-2 shadow-lg transition-all active:scale-[0.99]" id="downloadPdfBtn" onclick="triggerDownload()">
+<span class="material-symbols-outlined text-[20px]" id="downloadIcon">download</span>
+<span id="downloadLabel">Download Certified Audit PDF</span>
+</button>
+<!-- Return to Hub -->
+<button class="w-full min-h-[44px] px-space-md py-2.5 bg-surface-container hover:bg-surface-bright text-on-surface font-body-lg text-body-lg font-medium rounded-lg flex items-center justify-center gap-2 transition-colors" onclick="window.history.back()">
+<span class="material-symbols-outlined text-[18px]">dashboard</span>
+<span>Return to Student Hub</span>
+</button>
+</div>
+</div>
+<script>
+  function copyHash() {
+    const hash = document.getElementById('subHash').innerText.trim();
+    navigator.clipboard.writeText(hash).then(() => {
+      const copyText = document.getElementById('copyText');
+      copyText.innerText = 'Copied!';
+      setTimeout(() => {
+        copyText.innerText = 'Copy';
+      }, 2000);
+    }).catch(() => {
+      // Fallback
+      const copyText = document.getElementById('copyText');
+      copyText.innerText = 'Saved';
+      setTimeout(() => {
+        copyText.innerText = 'Copy';
+      }, 2000);
+    });
+  }
+
+  function triggerDownload() {
+    const btn = document.getElementById('downloadPdfBtn');
+    const label = document.getElementById('downloadLabel');
+    const icon = document.getElementById('downloadIcon');
+    
+    icon.innerText = 'hourglass_top';
+    label.innerText = 'Generating Encrypted PDF...';
+    btn.disabled = true;
+
+    setTimeout(() => {
+      icon.innerText = 'task_alt';
+      label.innerText = 'Receipt Downloaded';
+      btn.classList.remove('bg-primary-container', 'text-on-primary-container');
+      btn.classList.add('bg-secondary-container', 'text-on-secondary-container');
+      
+      setTimeout(() => {
+        icon.innerText = 'download';
+        label.innerText = 'Download Certified Audit PDF';
+        btn.disabled = false;
+        btn.classList.add('bg-primary-container', 'text-on-primary-container');
+        btn.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+      }, 3000);
+    }, 1200);
+  }
+</script></main>
+
+</body></html>
